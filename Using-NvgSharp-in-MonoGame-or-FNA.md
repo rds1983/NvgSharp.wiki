@@ -25,6 +25,7 @@ public Game1()
 		PreferredDepthStencilFormat = DepthFormat.Depth24Stencil8
 	};
 }
+```
 
 ## Context Creation
 Add following field to the Game class:
