@@ -35,6 +35,7 @@ Add following field to the Game class:
 And following code to the LoadContent method:
 ```c#
 	_context = new NvgContext(GraphicsDevice);
+```
 
 ## Drawing
 Add following code to Draw method to render a red circle:
