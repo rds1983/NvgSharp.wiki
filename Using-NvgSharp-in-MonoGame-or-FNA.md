@@ -25,3 +25,29 @@ public Game1()
 		PreferredDepthStencilFormat = DepthFormat.Depth24Stencil8
 	};
 }
+
+## Context Creation
+Add following field to the Game class:
+```c#
+	private NvgContext _context;
+```
+
+And following code to the LoadContent method:
+```c#
+	_context = new NvgContext(GraphicsDevice);
+
+## Drawing
+Add following code to Draw method to render a red circle:
+
+```c#
+	_context.BeginFrame(_graphics.PreferredBackBufferWidth, _graphics.PreferredBackBufferHeight, 1.0f);
+
+	_context.FillColor(Color.Red);
+	_context.Circle(100, 100, 20);
+	_context.Fill();
+
+	_context.EndFrame();
+```
+
+# Sample
+https://github.com/rds1983/NvgSharp/tree/master/samples/NvgSharp.Samples.Demo
