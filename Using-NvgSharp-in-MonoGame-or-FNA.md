@@ -8,7 +8,7 @@ There are two ways of referencing NvgSharp in the project:
     
     b. Add src/XNA/NvgSharp.{Engine}.csproj to the solution.
 
-      * If FNA is used, then the folder structure is expected to be following: [[images/FolderStructure.png]]
+      * If FNA is used, then [FontStashSharp](https://github.com/FontStashSharp/FontStashSharp) should be cloned too. The overall folder structure is expected to be following: [[/images/FolderStructure.png]]
 
 ## Stencil
 NvgSharp requires Game to be created with stencil.
