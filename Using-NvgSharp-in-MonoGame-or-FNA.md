@@ -1,6 +1,6 @@
 ## Adding Reference
 There are two ways of referencing NvgSharp in the project:
-1. Through nuget(works only for MonoGame and Stride): 
+1. Through nuget(works only for MonoGame): 
     * https://www.nuget.org/packages/NvgSharp.MonoGame/
 2. As source code(works for all supported engines):
     
