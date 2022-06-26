@@ -1,5 +1,6 @@
 ## Adding Reference
-Text rendering is implemented in the separate assembly NvgSharp.Text
+Text rendering is implemented in the separate assembly NvgSharp.Text.
+
 There are two ways of referencing it:
 1. Though NuGet:
 
