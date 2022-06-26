@@ -22,7 +22,7 @@ I.e. following code creates FontSystem from a ttf:
 Now you can use that FontSystem to render text in the NvgSharp:
 ```c#
   SpriteFontBase font = fontSystem.GetFont(18); // 18 is font size(line height in pixels)
-  _nvgContex.Text(font, "Hello, World!", 100, 100);
+  _nvgContext.Text(font, "Hello, World!", 100, 100);
 ```
 
 ## Aligned Text Rendering
