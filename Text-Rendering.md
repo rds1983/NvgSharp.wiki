@@ -2,8 +2,9 @@
 Text rendering is implemented in the separate assembly NvgSharp.Text
 There are two ways of referencing it:
 1. Though nuget:
-   a. [NvgSharp.Text for MonoGame](https://www.nuget.org/packages/NvgSharp.Text.MonoGame)
-   b. [NvgSharp.Text for generic game engine](https://www.nuget.org/packages/NvgSharp.Text)
+   [NvgSharp.Text for MonoGame](https://www.nuget.org/packages/NvgSharp.Text.MonoGame)
+   
+   [NvgSharp.Text for generic game engine](https://www.nuget.org/packages/NvgSharp.Text)
 2. From source code:
    Corresponding projects reside at src/NvgSharp.Text
 
