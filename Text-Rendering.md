@@ -1,14 +1,3 @@
-## Adding Reference
-Text rendering is implemented in the separate assembly NvgSharp.Text.
-
-There are two ways of referencing it:
-1. Though NuGet:
-
-   [NvgSharp.Text for MonoGame](https://www.nuget.org/packages/NvgSharp.Text.MonoGame)
-   
-   [NvgSharp.Text for generic game engine](https://www.nuget.org/packages/NvgSharp.Text)
-2. From source code. Corresponding projects reside at src/NvgSharp.Text.
-
 ## Usage
 NvgSharp uses [FontStashSharp](https://github.com/FontStashSharp/FontStashSharp) for the text rendering. 
 
