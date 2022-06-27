@@ -2,14 +2,14 @@
 There are two ways of referencing NvgSharp in the project:
 1. Through nuget(works only for MonoGame): 
     * https://www.nuget.org/packages/NvgSharp.MonoGame/
-    * https://www.nuget.org/packages/NvgSharp.Text.MonoGame/ (optional reference, if you need the text rendering)
+    * https://www.nuget.org/packages/NvgSharp.Text.MonoGame/ (optional reference, if you want the text rendering)
 2. As source code(works for all supported engines):
     
     a. Clone this repo.
     
     b. Add src/XNA/NvgSharp.{Engine}.csproj to the solution.
 
-    c. Add src/NvgSharp.Text/NvgSharp.Text.{Engine}.csproj to the solution.
+    c. Optionally add src/NvgSharp.Text/NvgSharp.Text.{Engine}.csproj to the solution, if you want the text rendering.
 
       * If FNA was used and the NvgSharp.Text.FNA.csproj was referenced, then [FontStashSharp](https://github.com/FontStashSharp/FontStashSharp) should be cloned too. The overall folder structure is expected to be following: [[images/FolderStructure.png]]
 
