@@ -8,6 +8,7 @@ There are two ways of referencing NvgSharp in the project:
     a. Clone this repo.
     
     b. Add following projects to the solution:
+
         * src/XNA/NvgSharp.{Engine}.csproj
         * src/NvgSharp.Text/NvgSharp.Text.{Engine}.csproj to the solution (optional reference, if you want the text rendering)
 
