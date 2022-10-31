@@ -45,13 +45,11 @@ And following code to the LoadContent method:
 Add following code to Draw method to render a red circle:
 
 ```c#
-	_context.BeginFrame(_graphics.PreferredBackBufferWidth, _graphics.PreferredBackBufferHeight, 1.0f);
-
 	_context.FillColor(Color.Red);
 	_context.Circle(100, 100, 20);
 	_context.Fill();
 
-	_context.EndFrame();
+	_context.Flush();
 ```
 
 # Sample
